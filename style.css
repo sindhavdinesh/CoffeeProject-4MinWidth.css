@@ -1,0 +1,404 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background-color: #eac8b8;
+}
+
+
+header {
+    background: #4b3a37;
+    padding: 18px 30px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav li {
+    list-style: none;
+}
+
+.nav li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    padding-bottom: 3px;
+    transition: 0.3s;
+}
+
+.nav li a:hover {
+    border-bottom: 2px solid white;
+}
+
+.search {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+/* Hero */
+.hero {
+    background: url(https://t4.ftcdn.net/jpg/03/26/12/23/360_F_326122335_RKvTXMb4RYkIzk94ZoPjkZQe2CUOVnen.jpg) no-repeat center/cover;
+    height: 350px;
+    width: 100%;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.text {
+    margin-left: 40px;
+}
+
+.text h1 {
+    font-size: 50px;
+}
+
+.text button {
+    padding: 10px 20px;
+    background: white;
+    border: 0;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+
+/* Section Heading */
+.section-heading {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.section-heading h2 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.section-heading p {
+    font-size: 14px;
+}
+
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    width: 250px;
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;        /* FIX HEIGHT */
+    object-fit: cover;    /* IMAGE PROPER CROP */
+    border-radius: 10px;
+}
+
+.card button {
+    padding: 8px 16px;
+    border: 1px solid black;
+    margin-top: 10px;
+}
+
+
+
+/* Products */
+.products {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 30px;
+}
+
+.item {
+    width: 250px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+}
+
+.tag {
+    background: #eee;
+    padding: 5px 10px;
+    border-radius: 30px;
+    font-size: 12px;
+    float: left;
+}
+
+.item img {
+    width: 100%;
+    height: 200px;         /* FIX HEIGHT */
+    object-fit: cover;     /* SAME CROP SIZE */
+    border-radius: 10px;   /* ROUND EDGE SAME */
+}
+
+/* Blog Section */
+.blogs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.b-card {
+    width: 250px;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.1);
+}
+
+.b-card img {
+    width: 100%;
+    height: 200px;      /* Images always same size */
+    object-fit: cover;  /* Crop perfectly */
+    border-radius: 10px;
+}
+
+.b-card h3 {
+    margin-top: 10px;
+    font-size: 17px;
+}
+
+.b-card p {
+    font-size: 13px;
+    margin: 8px 0;
+    color: #444;
+}
+
+.b-card button {
+    padding: 8px 18px;
+    background: #4b3a37;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.b-card button:hover {
+    background: #2d2220;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+}
+
+.f-main {
+    display: flex;
+    justify-content: space-around;
+    background: #1b1817;
+    color: white;
+    padding: 30px;
+}
+
+.f-main h4 {
+    margin-bottom: 10px;
+}
+
+.f-main i {
+    margin-right: 10px;
+}
+
+
+.f-bottom {
+    background: #64514c;
+    padding: 12px;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+/* Scrollable Milk Shakes */
+.shake-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 20px;
+}
+
+.shake-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.shake-scroll::-webkit-scrollbar-thumb {
+    background: #b88676;
+    border-radius: 10px;
+}
+
+.shake-scroll .item {
+    flex: 0 0 240px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+    scroll-snap-align: center;
+    border: 1px solid #ddd;
+}
+
+.shake-scroll img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.shake-scroll .item button {
+    margin-top: 10px;
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+
+
+
+/* =================== XS DEVICE (Extra Small) - upto 575px =================== */
+@media only screen and (max-width:575px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .cards, .blogs, .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card, .b-card, .item {
+        width: 90%;
+    }
+
+    .hero {
+        height: 200px;
+        text-align: center;
+    }
+
+    .shake-scroll .item {
+        flex: 0 0 180px;
+    }
+}
+
+
+
+/* =================== SM DEVICE (Small) - 576px to 767px =================== */
+@media only screen and (min-width:576px) and (max-width:767px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .card, .b-card, .item {
+        width: 80%;
+    }
+
+    .hero {
+        height: 240px;
+    }
+}
+
+
+
+/* =================== MD DEVICE (Medium) - 768px to 991px =================== */
+@media only screen and (min-width:768px) and (max-width:991px) {
+
+    .nav {
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .cards, .blogs {
+        flex-wrap: wrap;
+    }
+
+    .card, .b-card {
+        width: 45%;
+    }
+
+    footer .f-main {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .shake-scroll .item {
+        flex: 0 0 220px;
+    }
+}
+
+
+
+/* =================== LG DEVICE (Large) - 992px to 1199px =================== */
+@media only screen and (min-width:992px) and (max-width:1199px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    .card, .b-card {
+        width: 30%;
+    }
+
+    .hero {
+        height: 300px;
+    }
+}
+
+
+
+/* =================== XL DEVICE (Extra Large) - 1200px to 1399px =================== */
+@media only screen and (min-width:1200px) and (max-width:1399px) {
+
+    .hero {
+        height: 350px;
+    }
+
+    body {
+        font-size: 17px;
+    }
+}
+
+
+
+/* =================== XXL DEVICE (Extra Extra Large) - 1400px Above =================== */
+@media only screen and (min-width:1400px) {
+
+    .hero {
+        height: 420px;
+    }
+
+    body {
+        font-size: 18px;
+    }
+
+    .cards, .blogs {
+        gap: 40px;
+    }
+}
